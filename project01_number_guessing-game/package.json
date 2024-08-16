@@ -6,7 +6,7 @@
   "type": "module",
   "bin": "./JS-Complied-files/index.js",
   "scripts": {
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "keywords": [],
   "author": "",
